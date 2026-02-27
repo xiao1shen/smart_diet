@@ -1,0 +1,18 @@
+# 核心框架
+fastapi==0.104.1
+uvicorn==0.24.0
+
+# 数据库连接
+sqlalchemy==2.0.23
+pymysql==1.1.0
+cryptography==41.0.5
+
+# 数据验证与环境配置
+pydantic==2.5.2
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# AI 与 图像处理 (为后续功能预留)
+openai==1.3.5
+httpx==0.25.1
+python-multipart==0.0.7

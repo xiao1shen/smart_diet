@@ -1,0 +1,11 @@
+# 后端
+backend/benv/
+backend/__pycache__/
+backend/*.pyc
+
+# 前端
+frontend/node_modules/
+frontend/.next/
+
+# 数据库备份文件
+*.sql
